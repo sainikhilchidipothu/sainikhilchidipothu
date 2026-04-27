@@ -1,16 +1,37 @@
-## Hi there 👋
+# Sai Nikhil Chidipothu
 
-<!--
-**sainikhilchidipothu/sainikhilchidipothu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate student at the University of Central Florida.
 
-Here are some ideas to get you started:
+[Portfolio](https://sainikhilchidipothu.online/) · [LinkedIn](https://www.linkedin.com/in/sainikhilchidipothu/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Areas of Interest
+
+- Machine Learning
+- Computer Vision
+- LLM pruning and model optimization
+- Retrieval-Augmented Generation
+- AI agents
+- Full-stack AI applications
+- Cloud and deployment workflows
+
+---
+
+## Tools I Use
+
+**Languages:** Python, Java, C, SQL, JavaScript  
+**ML / AI:** TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, YOLOv8, Transformers, LangChain  
+**Web:** Flask, FastAPI, React.js, Streamlit, HTML, CSS, Tailwind CSS  
+**Cloud / DevOps:** AWS, Docker, Kubernetes, GitHub Actions, Jenkins, Linux  
+**Data:** PostgreSQL, MongoDB, Pandas, NumPy, PySpark  
+
+---
+
+## What I’m Exploring
+
+```text
+LLM efficiency      → pruning, sparsity, quantization
+Computer vision    → detection, classification, real-time inference
+AI applications    → usable interfaces around ML models
+Deployment         → Docker, cloud services, CI/CD workflows
